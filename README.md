@@ -27,7 +27,7 @@
 Certains drapeaux récompensent une **procédure correcte** ou une **bonne décision**. D'autres se trouvent dans les pièces à conviction et se soumettent dans le panneau « Drapeaux ».
 
 ## Jouer
-
+r https://vbenji23.github.io/main-courante-ctf/
 Ouvre `index.html` dans un navigateur, ou active GitHub Pages sur le dépôt. Aucune installation n'est nécessaire et rien ne passe par le réseau. La progression est sauvegardée dans le navigateur.
 
 ## Avertissement
